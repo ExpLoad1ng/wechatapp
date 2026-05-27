@@ -1,0 +1,504 @@
+{
+	"pages": [{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	, {
+		"path": "pages/news-detail/news-detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "资讯详情"
+		}
+	}
+	,{
+		"path": "pages/yonghu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/youwangonglve/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/youwangonglve/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/youwangonglve/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/lvyouyouji/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/lvyouyouji/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/lvyouyouji/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianfenlei/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianfenlei/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianfenlei/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/jingdianmenpiao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianmenpiao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/jingdianmenpiao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/yonghugonglve/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghugonglve/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghugonglve/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/yonghuyouji/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghuyouji/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/yonghuyouji/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/news/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/news/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/news/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/aboutus/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/aboutus/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/aboutus/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/systemintro/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/systemintro/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/systemintro/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/messages/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/messages/liuyan",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussyouwangonglve/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyouwangonglve/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyouwangonglve/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discusslvyouyouji/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discusslvyouyouji/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discusslvyouyouji/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussjingdianxinxi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussjingdianxinxi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussjingdianxinxi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussyonghugonglve/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyonghugonglve/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyonghugonglve/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	,{
+		"path": "pages/discussyonghuyouji/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyonghuyouji/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	},{
+		"path": "pages/discussyonghuyouji/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	, {
+		"path": "pages/pay-confirm/pay-confirm",
+		"style": {
+			"navigationBarTitleText": "确认支付"
+		}
+	}
+    , {
+        "path": "pages/map/index",
+        "style": {
+            "navigationBarBackgroundColor": "#5657B0",
+            "navigationBarTextStyle": "white",
+            "navigationBarTitleText": "地图"
+        }
+    }
+    ,{
+        "path": "common/linkOthers/linkOthers",
+        "style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white"
+        }
+    }
+	, {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	}
+	,{
+		"path": "pages/shop/list",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "文旅商城"
+		}
+	}
+	,{
+		"path": "pages/shop/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "商品详情"
+		}
+	}
+	,{
+		"path": "pages/shop/cart",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "购物车"
+		}
+	}
+	,{
+		"path": "pages/shop/order",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "确认订单"
+		}
+	}
+	,{
+		"path": "pages/shop/my-orders",
+		"style": {
+			"navigationBarBackgroundColor": "#5657B0",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的订单"
+		}
+	}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "河南省南阳市文旅管理平台",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#FFFFFF",
+		"selectedColor": "#C2C2FE",
+		"borderStyle": "white",
+		"backgroundColor": "#5657B0",
+		"list": [{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "发现南阳"
+			}
+			
+
+			,{
+				"pagePath": "pages/jingdianxinxi/list",
+				"iconPath": "/static/tabs/icon1.png",
+				"selectedIconPath": "/static/tabs/icon1_act.png",
+				"text": "文旅服务"
+			}
+
+
+
+
+
+            , {
+                "pagePath": "pages/map/index",
+                "iconPath": "/static/tabs/map.png",
+                "selectedIconPath": "/static/tabs/map_act.png",
+                "text": "智慧导览"
+            }
+			
+			, {
+                "pagePath": "pages/shop/list",
+                "iconPath": "/static/tabs/cart.png",
+                "selectedIconPath": "/static/tabs/cart1.png",
+                "text": "文旅商城"
+            }
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的空间"
+			}
+		]
+	}
+}
